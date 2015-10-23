@@ -1,1 +1,1 @@
-Welcome to the DayCare wiki!
+### Welcome to the DayCare wiki!
