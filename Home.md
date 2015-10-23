@@ -10,6 +10,7 @@ Every parent wants to be up to date with his children and cares for his well bei
 
 --------------------------------
 ### Pages:
+----------------------
 [Home](https://github.com/chenbachar/daycare/wiki)
 
 [Project Diary](https://trello.com/b/oNUHO7G5/daycare)
