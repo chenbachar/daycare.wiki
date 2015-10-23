@@ -2,11 +2,12 @@
 
 ![Product Logo](https://cloud.githubusercontent.com/assets/11423600/10700247/0f38ee44-79c5-11e5-933d-28bd9e408178.png)
 
-_The product:_
 
-**DayCare** is an Android application that provides connection between the "Nanny" and the child parents.
-The application also provides managing features for the Nanny that will improve and simplify her work during the day.
-Every parent wants to be up to date with his children and cares for his well being, **DayCare** connects the Nanny to the parent by creating a message board that will be updated from the Nanny and keeping the parent aware of what is happening in the daycare during the day, thus giving the parents enough security that their child is being taken care of properly.
+_Our product:_
+Every parent wants to be up to date with his children well being, our product is an Android application that connects the Nanny to the parent instantly by creating a message board that Nanny will update frequently and keep the parent aware of what is happening in the daycare during the day, thus giving the parents enough security that their child is being taken care of properly. 
+
+But that's not everything our application can do, the application also provides managing features for the Nanny that will improve and simplify her work during the day. Arranging documents, 
+
 
 --------------------------------
 
