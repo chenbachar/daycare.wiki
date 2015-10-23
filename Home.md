@@ -1,6 +1,6 @@
 **Welcome to the DayCare wiki!**
 
-_(LOGO HERE - in the future)_
+![Product Logo](https://cloud.githubusercontent.com/assets/11423600/10700247/0f38ee44-79c5-11e5-933d-28bd9e408178.png)
 
 _The product:_
 
