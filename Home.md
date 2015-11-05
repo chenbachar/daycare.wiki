@@ -13,7 +13,7 @@ But that's not everything our application can do, the application also provides 
 --------------------------------
 
 #### Deployment:
-![qr_code](https://cloud.githubusercontent.com/assets/11423600/10826901/9c4d929a-7e74-11e5-8bde-ad854d0d3101.jpg)
+![qr_code](https://cloud.githubusercontent.com/assets/11423600/10981002/ad624532-840d-11e5-851f-d5ce62197cf1.jpg)
 
 --------------------------------
 
