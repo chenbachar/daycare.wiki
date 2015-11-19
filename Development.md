@@ -9,4 +9,4 @@
 
 **Distribution:** Server will be distributed in openShift.
 
-# ** Development Process: **
+# **Development Process:**
