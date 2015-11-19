@@ -8,3 +8,5 @@
 * UI and client-side will be created in Android (Including: Java,XML).
 
 **Distribution:** Server will be distributed in openShift.
+
+# ** Development Process: **
