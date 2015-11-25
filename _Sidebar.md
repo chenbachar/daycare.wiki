@@ -5,3 +5,5 @@ Quick Links
 [Distribution]()
 
 [Issues Board](https://waffle.io/chenbachar/daycare)
+
+[![Project Diary](https://cloud.githubusercontent.com/assets/11423600/10701695/afb23404-79cd-11e5-85f8-3c442060794c.png)](https://trello.com/b/oNUHO7G5/daycare)
