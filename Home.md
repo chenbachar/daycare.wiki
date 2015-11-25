@@ -24,12 +24,3 @@ But that's not everything our application can do, the application also provides 
 --------------------------------
 
 ### Documentation: 
-
---------------------------------
-
-### Pages:
-[Home](https://github.com/chenbachar/daycare/wiki)
-
-[Development](https://github.com/chenbachar/daycare/wiki/Development)
-
-[Issues Board](https://waffle.io/chenbachar/daycare)
