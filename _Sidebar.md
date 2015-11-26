@@ -1,4 +1,4 @@
-Quick Links
+Main menu
 ---
 [Download (.apk)](https://github.com/chenbachar/daycare/blob/master/deployment-app/daycare-app.apk?raw=true)
 
