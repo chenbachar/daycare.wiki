@@ -12,11 +12,15 @@ Project Managment
 
 [![Project Diary](https://cloud.githubusercontent.com/assets/11423600/10701695/afb23404-79cd-11e5-85f8-3c442060794c.png)](https://trello.com/b/oNUHO7G5/daycare)
 
+--------------------------
+
 Distribution
 ---
 [Download (.apk)](https://github.com/chenbachar/daycare/blob/master/deployment-app/daycare-app.apk?raw=true)
 
 [Distribution]()
+
+--------------------------
 
 Docs
 ---
