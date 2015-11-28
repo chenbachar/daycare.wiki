@@ -16,7 +16,7 @@ Project Managment
 
 Distribution
 ---
-[Download (.apk)](https://github.com/chenbachar/daycare/blob/master/deployment-app/daycare-app.apk?raw=true)
+[![Download (.apk)](https://cloud.githubusercontent.com/assets/11423600/11454273/e3ee1166-962e-11e5-9f87-08b258291f08.PNG)](https://github.com/chenbachar/daycare/blob/master/deployment-app/daycare-app.apk?raw=true)
 
 [Distribution]()
 
