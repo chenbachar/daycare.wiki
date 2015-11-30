@@ -23,16 +23,10 @@
 |Risk|Priority|Possible Solution|
 |-----------|---|------|
 |Face recognition does not recognize faces and therefore not 'Tag' picture|Hard|Face detection and suggestion to manually 'Tag'|
-|a|b|c|
-|a|b|c|
-|a|b|c|
-|a|b|c|
-MongoDB לא קורא עברית	קשה	קידוד בשפה אחרת וכתיבת אלגוריתם לתרגום לעברית
-מסמכים אישיים נמצאים על השרת ולכן יש צורך באבטחת מידע	בינונית	שימוש בפלטפורמות עם אבטחה גבוהה וכן שימוש בהצפנת מסרים והצפנת מידע
-שירות לא יציב	קשה	בדיקות מקיפות על כל הפונקציונאליות של האפליקציה וכן תחזוקה שוטפת של השירות
-אי עמידה בזמנים
-(יש זמן מוגבל לסיום הפרויקט)	בינוני	תכנון נכון יותר של הזמן והכנת לו"ז מסודר.
-כמו כן, נדרשת עבודה בספרינטים בשיטת Agile Scrum
-חוסר ידע וניסיון בפיתוח בשפת Node.JS /Android 	קשה	הכנה מוקדמת וניצול זמן פנוי ללמוד את השפות בהם אשתמש בפרויקט
-נפח הפרויקט גדול מידי ביחס לכוח אדם קיים	בינוני	ביטול של תכונות לא הכרחיות בפרויקט על מנת להתמקד בתכונות חשובות יותר
-מסד נתונים קטן מידי ולא מצליח להכיל את כל הנתונים של הפרויקט	בינוני	השכרה / קניה של מסד נתונים גדול יותר המתאים לפרויקט
+|MongoDB does not support Hebrew|Hard|Encoding in another language and translating afterwards|
+|Personal documents online, means there is a need for security|Medium|Use platforms with higher security and data encryption|
+|Service is unstable|Hard|Check all app functionality on a weekly basis|
+|Not following proper schedule|Medium|Prior planning of the schedule and planning daily tasks. Follow Agile-Scrum principles|
+|Lack of knowledge in Node.JS / Android|Hard|Study the language before starting to work on the project and use free time to learn and improve|
+|Project Volume is too large for existing manpower |Medium|Remove not nesessary features and focusing on important features|
+|Database is too small to hold all data|Medium|Buy or rent larger database that fits the project needs|
