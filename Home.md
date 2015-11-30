@@ -5,10 +5,13 @@
 
 **_Our product:_**
 
-Every parent wants to be up to date with his children's well being, our product is an Android application that connects the nanny to the parent instantly by creating a message board that the nanny will have to update frequently to keep the parent aware of what is happening in the daycare during the day, thus giving the parents enough security that their child is being taken care of properly. 
-Besides messages from the nanny, the parents would be able to see pictures and videos from the daycare, vacation dates, documents (such as: the agreement they signed), etc.
+Every parent wants to be up to date with his children's well being. Therefore, there's a need for some sort of communication way to connect between the nanny and the parents without the need of constantly calling the daycare and disturbing the routine of the day at the daycare.
 
-But that's not everything our application can do, the application also provides managing features for the Nanny that will improve and simplify her work during the day. Organizing documents, tracking yearly and monthly budget, tracking parents payments and more.
+Our product provides an Android application that connects the nanny to the parent instantly by creating a message board that the nanny will have to update frequently (when she is free to do so) to keep the parent aware of what is happening in the daycare during the day, thus giving the parents enough confidence that their child is being taken care of properly. 
+
+Besides messages from the nanny, the parents would be able to see pictures and videos from the daycare, vacation dates, documents (such as: the agreement they signed), and more.
+
+But that's not everything our application can do. The application also provides managing features for the nanny that will improve and simplify her work during the day. Organizing documents, tracking yearly and monthly budget, tracking parents payments and more.
 
 --------------------------------
 
