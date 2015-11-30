@@ -19,3 +19,5 @@
 3. Medium Bugs: These bugs include database errors, link errors, low response time.
 
 4. Low/minor Bugs: These bugs are typos, simple GUI errors.
+
+# **Risks:**
