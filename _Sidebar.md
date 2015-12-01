@@ -1,6 +1,6 @@
 Links
 ---
-[![Home](https://cloud.githubusercontent.com/assets/11423600/7302947/bed2f4b8-e9f5-11e4-92ab-5432372defcf.PNG)](https://github.com/chenbachar/daycare/wiki)
+[Home](https://github.com/chenbachar/daycare/wiki)
 
 [Development](https://github.com/chenbachar/daycare/wiki/Development)
 
