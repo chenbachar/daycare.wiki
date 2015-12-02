@@ -13,7 +13,6 @@ Besides messages from the nanny, the parents would be able to see pictures and v
 
 But that's not everything our application can do. The application also provides managing features for the nanny that will improve and simplify her work during the day. Organizing documents, tracking yearly and monthly budget, tracking parents payments and more.
 
---------------------------------
 
 # Deployment:
 
