@@ -18,7 +18,7 @@ But that's not everything our application can do. The application also provides 
 #### Deployment:
 ![qr_code](https://cloud.githubusercontent.com/assets/11423600/10981002/ad624532-840d-11e5-851f-d5ce62197cf1.jpg)
 
-or
+### or
 
 [![Download (.apk)](https://cloud.githubusercontent.com/assets/11423600/11454273/e3ee1166-962e-11e5-9f87-08b258291f08.PNG)](https://github.com/chenbachar/daycare/blob/master/deployment-app/daycare-app.apk?raw=true)
 
