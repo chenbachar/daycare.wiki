@@ -11,7 +11,9 @@ Links
 
 Project Managment
 ---
-[Issues Board](https://waffle.io/chenbachar/daycare)
+
+[![Issues board](https://cloud.githubusercontent.com/assets/11423600/11525895/5132e9d8-98df-11e5-8d91-af02d3533a43.png)
+](https://waffle.io/chenbachar/daycare)
 
 [![Project Diary](https://cloud.githubusercontent.com/assets/11423600/10701695/afb23404-79cd-11e5-85f8-3c442060794c.png)](https://trello.com/b/oNUHO7G5/daycare)
 
