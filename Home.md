@@ -1,4 +1,4 @@
-**Welcome to the DayCare wiki!**
+**Welcome to the GanON wiki!**
 
 ![Product Logo](https://cloud.githubusercontent.com/assets/11423600/10700247/0f38ee44-79c5-11e5-933d-28bd9e408178.png)
 
