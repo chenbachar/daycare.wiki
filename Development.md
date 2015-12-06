@@ -11,7 +11,7 @@
 # **Development Process:**
 
 # **Issues Labels:**
-1. Show-stopper (critical bugs): The core dumps, application crashes,products abnormally shuts down, losing data. 
+1. Show-stopper (critical bugs): The core dumps, application crashes abnormally shuts down, losing data. 
 
 2. Major Bugs: These bugs CAN become more severe but the application works with it and therefore not affecting the UX in a critical way.
 
