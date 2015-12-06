@@ -11,13 +11,13 @@
 # **Development Process:**
 
 # **Issues Labels:**
-1. Show-stopper (critical bugs): The core dumps, application crashes, abnormally shuts down, losing data. 
+1. **Show-stopper (critical bugs)**: The core dumps, application crashes, abnormally shuts down, losing data. 
 
-2. Major Bugs: These bugs CAN become more severe but the application works with it and therefore not affecting the UX in a critical way.
+2. **Major Bugs**: These bugs CAN become more severe but the application works with it and therefore not affecting the UX in a critical way.
 
-3. Medium Bugs: These bugs include database errors, link errors, low response time.
+3. **Medium Bugs**: These bugs include database errors, link errors, low response time.
 
-4. Low/minor Bugs: These bugs are typos, simple GUI errors.
+4. **Low/minor Bugs**: These bugs are typos, simple GUI errors.
 
 # **Risks:**
 |Risk|Priority|Possible Solution|
