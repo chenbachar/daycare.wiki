@@ -6,6 +6,7 @@ Links
 
 [Diagrams](https://github.com/chenbachar/daycare/wiki/Diagrams)
 
+[User Manual](https://github.com/chenbachar/daycare/wiki/User-Manual)
 
 
 
