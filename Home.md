@@ -1,6 +1,7 @@
 **Welcome to the GanON wiki!**
 
-![Product Logo](https://cloud.githubusercontent.com/assets/11423600/10700247/0f38ee44-79c5-11e5-933d-28bd9e408178.png)
+![ganon-v2](https://cloud.githubusercontent.com/assets/11423600/11910268/ff880102-a5fb-11e5-9909-e32b782f08df.png)
+
 
 
 **_Our product:_**
