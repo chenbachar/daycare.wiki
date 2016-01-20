@@ -17,7 +17,7 @@ But that's not everything our application can do. The application also provides 
 
 # Deployment:
 
-### Scan barcode:
+###To download the app, simply scan the barcode:
 ![qr_code](https://cloud.githubusercontent.com/assets/11423600/10981002/ad624532-840d-11e5-851f-d5ce62197cf1.jpg)
 
 ### or:
